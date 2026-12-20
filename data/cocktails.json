@@ -173870,5 +173870,55 @@
     "is_public": true,
     "style": "ショート",
     "slug": "karin"
+  },
+  {
+    "id": "20068",
+    "name_ja": "セメスター・アブロード",
+    "name_en": "Semester Abroad",
+    "category_ja": "カクテル",
+    "category_en": "Cocktail",
+    "glass_ja": "カクテルグラス",
+    "glass_en": "Cocktail glass",
+    "alcoholic_ja": "アルコール",
+    "alcoholic_en": "Alcoholic",
+    "base": "Whiskey",
+    "image": "",
+    "ingredients": [
+      {
+        "name_ja": "ライウイスキー",
+        "name_en": "Rye whiskey",
+        "measure_ja": "60 ml",
+        "measure_en": "60 ml"
+      },
+      {
+        "name_ja": "フェルネット・ブランカ",
+        "name_en": "Fernet-Branca",
+        "measure_ja": "15 ml",
+        "measure_en": "15 ml"
+      },
+      {
+        "name_ja": "オレンジキュラソー",
+        "name_en": "Orange curaçao",
+        "measure_ja": "30 ml",
+        "measure_en": "30 ml"
+      },
+      {
+        "name_ja": "オレンジピール",
+        "name_en": "Orange peel",
+        "measure_ja": "1片",
+        "measure_en": "1 twist"
+      }
+    ],
+    "instructions_ja": "ミキシンググラスにライウイスキー、フェルネット・ブランカ、オレンジキュラソー（ドライキュラソー）と氷を入れてステアし、冷やしたカクテルグラスに漉し入れる。オレンジピールでグラスの縁をなぞり、ピールは取り除く。ライの骨格にフェルネットの薬草の苦味とキュラソーの甘みが重なる、強めで複雑なショート。",
+    "instructions_en": "Stir the rye whiskey, Fernet-Branca and dry curaçao with ice and strain into a chilled cocktail glass. Rub an orange zest around the rim and discard it.",
+    "iba": null,
+    "tags": [
+      "short"
+    ],
+    "is_public": true,
+    "style": "ショート",
+    "base_detail": "ライウイスキー",
+    "aliases": [],
+    "slug": "semester-abroad"
   }
 ]
